@@ -405,6 +405,10 @@ ul {
   color: var(--olive);
 }
 
+.mobile-menu .btn--navy {
+  color: #ffffff;
+}
+
 /* ==========================================================================
    Hero Section
    ========================================================================== */
@@ -1365,9 +1369,11 @@ ul {
 
   .services__photo {
     flex: none;
-    aspect-ratio: 16 / 10;
-    min-height: 240px;
-    max-height: 340px;
+    width: 100%;
+    height: 240px;
+    min-height: 0;
+    max-height: none;
+    aspect-ratio: auto;
   }
 
   .legal-summary,
@@ -1409,6 +1415,15 @@ ul {
 
   .hero {
     padding-block: 28px 48px;
+  }
+
+  .hero__media {
+    width: 100%;
+    margin: 0;
+  }
+
+  .hero__image {
+    aspect-ratio: 5 / 4;
   }
 
   .info-grid,
