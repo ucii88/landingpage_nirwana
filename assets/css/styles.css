@@ -52,6 +52,7 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: calc(var(--nav-height) + 16px);
+  overflow-x: clip;
 }
 
 body {
@@ -62,6 +63,7 @@ body {
   color: var(--text-primary);
   background-color: var(--bg-page);
   -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
 }
 
 img {
@@ -92,7 +94,8 @@ h4 {
 
 p,
 dl,
-dd {
+dd,
+figure {
   margin: 0;
 }
 
@@ -271,9 +274,9 @@ ul {
   top: 0;
   z-index: 50;
   height: var(--nav-height);
-  background-color: rgba(255, 255, 255, 0.94);
-  backdrop-filter: blur(10px);
+  background-color: #ffffff;
   border-bottom: 1px solid var(--border);
+  box-shadow: 0 1px 10px rgba(15, 41, 54, 0.05);
 }
 
 .nav-bar {
@@ -305,7 +308,8 @@ ul {
 .brand-logo img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  padding: 3px;
 }
 
 .nav-links {
@@ -350,12 +354,20 @@ ul {
   display: none;
   width: 42px;
   height: 42px;
+  padding: 0;
   border-radius: 10px;
   border: 1px solid var(--border);
   background-color: var(--bg-surface);
   align-items: center;
   justify-content: center;
   color: var(--navy);
+}
+
+.nav-toggle svg {
+  width: 22px;
+  height: 22px;
+  display: block;
+  flex-shrink: 0;
 }
 
 .mobile-menu {
@@ -379,7 +391,7 @@ ul {
   margin-bottom: 16px;
 }
 
-.mobile-menu a {
+.mobile-menu ul a {
   display: block;
   padding: 10px 12px;
   border-radius: var(--radius-sm);
@@ -387,8 +399,8 @@ ul {
   color: var(--navy);
 }
 
-.mobile-menu a:hover,
-.mobile-menu a[aria-current="page"] {
+.mobile-menu ul a:hover,
+.mobile-menu ul a[aria-current="page"] {
   background-color: var(--olive-soft);
   color: var(--olive);
 }
@@ -1347,7 +1359,7 @@ ul {
   .vision__grid,
   .services__grid,
   .footer-cta__grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 32px;
   }
 
@@ -1378,8 +1390,12 @@ ul {
 }
 
 @media (max-width: 768px) {
+  :root {
+    --nav-height: 68px;
+  }
+
   .section {
-    padding-block: 56px;
+    padding-block: 52px;
   }
 
   .nav-links,
@@ -1392,7 +1408,7 @@ ul {
   }
 
   .hero {
-    padding-block: 36px 56px;
+    padding-block: 28px 48px;
   }
 
   .info-grid,
@@ -1402,7 +1418,7 @@ ul {
   .approach-grid,
   .onboarding-grid,
   .projects-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .clients-grid {
@@ -1438,8 +1454,14 @@ ul {
     width: calc(100% - 32px);
   }
 
+  .hero__cta .btn,
+  .footer-cta__actions .btn,
+  .portfolio-cta-band__actions .btn {
+    flex: 1 1 auto;
+  }
+
   .clients-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .project-dialog__content {
