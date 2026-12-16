@@ -12,7 +12,7 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
     rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/styles.css?v=5">
+  <link rel="stylesheet" href="assets/css/styles.css?v=7">
 </head>
 
 <body>
@@ -559,8 +559,7 @@
             <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">Semua
               Proyek</button>
             <button type="button" class="filter-btn" data-filter="arsitek" aria-pressed="false">Mitra Arsitek</button>
-            <button type="button" class="filter-btn" data-filter="komersial" aria-pressed="false">Hospitality &amp;
-              Komersial</button>
+            <button type="button" class="filter-btn" data-filter="komersial" aria-pressed="false">Proyek Lainnya</button>
           </div>
         </div>
 
@@ -568,7 +567,7 @@
 
         <div class="portfolio-more">
           <a href="portofolio.html" class="btn btn--outline">
-            Lihat Proyek Lainnya (15 Proyek)
+            Lihat Proyek Lainnya (29 Proyek)
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
               stroke-linejoin="round" aria-hidden="true">
               <line x1="5" y1="12" x2="19" y2="12"></line>
@@ -580,24 +579,38 @@
         <div class="clients-banner">
           <div class="clients-banner__head">
             <h3 class="clients-banner__title">Daftar Klien &amp; Mitra Proyek</h3>
-            <span class="clients-banner__count">15+ Klien Terpercaya</span>
+            <span class="clients-banner__count">29+ Klien &amp; Mitra Arsitek</span>
           </div>
           <ul class="clients-grid">
             <li class="client-pill">Rakta Studio</li>
-            <li class="client-pill">Pranala Asosiate</li>
-            <li class="client-pill">RDMA Desain</li>
-            <li class="client-pill">Hartstudio Design</li>
+            <li class="client-pill">Pranala Associates</li>
+            <li class="client-pill">RDMA Design</li>
+            <li class="client-pill">Hart Studio</li>
             <li class="client-pill">Taka Project</li>
+            <li class="client-pill">Tantiklam</li>
             <li class="client-pill">Tantjiangay</li>
+            <li class="client-pill">Andi Buncay</li>
+            <li class="client-pill">Studio Avana</li>
+            <li class="client-pill">Axial Studio</li>
+            <li class="client-pill">PMP Associates</li>
+            <li class="client-pill">Studio Dinding</li>
+            <li class="client-pill">Han Architect</li>
+            <li class="client-pill">Nelson Architect</li>
+            <li class="client-pill">Hotel Indigo Dago</li>
+            <li class="client-pill">Hotel voco Setiabudhi</li>
+            <li class="client-pill">Hotel Hilton Kotabaru</li>
+            <li class="client-pill">UKRI Bandung</li>
+            <li class="client-pill">PT. Ultra Jaya</li>
+            <li class="client-pill">PT. Nirwana Textile</li>
+            <li class="client-pill">Cafe Bergamot</li>
+            <li class="client-pill">Cafe Dr. Ells</li>
+            <li class="client-pill">Cafe Bagi Kopi Dago</li>
+            <li class="client-pill">Cafe Imago Hills Dago</li>
+            <li class="client-pill">Cahaya Villa Garut</li>
             <li class="client-pill">Louvin Apartement</li>
             <li class="client-pill">Bungalow Homes</li>
             <li class="client-pill">Twocents Bandung</li>
-            <li class="client-pill">Imago Hills Bandung</li>
             <li class="client-pill">Silk Thai Jakarta</li>
-            <li class="client-pill">Nelson Architect</li>
-            <li class="client-pill">Cahaya Villa Garut</li>
-            <li class="client-pill">Bermagot Bandung</li>
-            <li class="client-pill">Han Architect</li>
           </ul>
         </div>
       </div>
@@ -770,7 +783,25 @@
   <!-- Project Detail Modal -->
   <dialog id="project-dialog" class="project-dialog" closedby="any" aria-labelledby="dialog-project-title">
     <div class="project-dialog__media">
-      <img id="dialog-project-img" class="project-dialog__img" src="" alt="" width="720" height="420">
+      <img id="dialog-project-img" class="project-dialog__img" src="" alt="" width="760" height="360">
+      <div id="dialog-project-placeholder" class="project-dialog__placeholder" hidden>
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"></path>
+          <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path>
+        </svg>
+        <span>Dokumentasi Foto Segera Diperbarui</span>
+      </div>
+      <button type="button" id="dialog-gallery-prev" class="project-dialog__nav project-dialog__nav--prev" aria-label="Foto sebelumnya" hidden>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="15 18 9 12 15 6"></polyline>
+        </svg>
+      </button>
+      <button type="button" id="dialog-gallery-next" class="project-dialog__nav project-dialog__nav--next" aria-label="Foto berikutnya" hidden>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+      </button>
+      <span id="dialog-gallery-counter" class="project-dialog__counter" hidden>1 / 1</span>
       <button type="button" id="dialog-project-close" class="project-dialog__close" aria-label="Tutup pratinjau proyek">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
           stroke-linecap="round" aria-hidden="true">
@@ -779,9 +810,23 @@
         </svg>
       </button>
     </div>
+    <div id="dialog-gallery-thumbs" class="project-dialog__thumbs" hidden></div>
     <div class="project-dialog__content">
-      <span id="dialog-project-tag" class="project-card__tag"></span>
+      <div class="project-dialog__meta">
+        <span id="dialog-project-tag" class="project-card__tag"></span>
+        <span class="project-dialog__location">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+          <span id="dialog-project-location"></span>
+        </span>
+      </div>
       <h2 id="dialog-project-title" class="project-dialog__title"></h2>
+      <div id="dialog-subprojects-wrap" class="project-dialog__subprojects" hidden>
+        <span class="project-dialog__sublabel">Pilihan Proyek &amp; Lokasi</span>
+        <div id="dialog-subprojects-list" class="project-dialog__sublist"></div>
+      </div>
       <p id="dialog-project-desc" class="project-dialog__desc"></p>
       <div class="project-dialog__actions">
         <a id="dialog-project-wa" href="https://wa.me/6289630141020" target="_blank" rel="noopener noreferrer"
@@ -791,8 +836,8 @@
     </div>
   </dialog>
 
-  <script src="assets/js/projects-data.js" defer></script>
-  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/projects-data.js?v=6" defer></script>
+  <script src="assets/js/main.js?v=6" defer></script>
 </body>
 
 </html>
